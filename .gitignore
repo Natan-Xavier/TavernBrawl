@@ -1,0 +1,26 @@
+# Arquivos compilados do Java
+*.class
+
+# Pastas de saída de build (Build output directories)
+/out/
+/target/
+/build/
+
+# Arquivos e pastas do IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Arquivos do VS Code (caso abra o projeto lá no futuro)
+.vscode/
+
+# Arquivos de Banco de Dados local (Opcional, mas recomendado)
+# Isso impede que você suba o seu banco com os dados da SUA campanha privada.
+# Você deve subir apenas o arquivo vazio ou o script de criação do banco.
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos de Sistema Operacional (Lixo do Windows/Mac)
+.DS_Store
+Thumbs.db
