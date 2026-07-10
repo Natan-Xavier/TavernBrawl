@@ -11,12 +11,7 @@
 *.iml
 *.iws
 
-# Arquivos do VS Code (caso abra o projeto lá no futuro)
-.vscode/
-
-# Arquivos de Banco de Dados local (Opcional, mas recomendado)
-# Isso impede que você suba o seu banco com os dados da SUA campanha privada.
-# Você deve subir apenas o arquivo vazio ou o script de criação do banco.
+# Arquivos de Banco de Dados local 
 *.db
 *.sqlite
 *.sqlite3
