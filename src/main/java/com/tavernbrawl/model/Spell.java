@@ -16,6 +16,7 @@ public class Spell implements Cloneable {
     private String damageDice;
     private String savingThrowType;
     private String conditionApplied;
+    private String conditionEffect;
 
     // Persistência Híbrida: Lista de classes conjuradoras permitidas salva como JSON
     private String availableClassesJson;
@@ -50,42 +51,94 @@ public class Spell implements Cloneable {
     }
 
     // --- Getters e Setters ---
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    public int getId() {
+        return id;
+    }
+    public void setId(int id) {
+        this.id = id;
+    }
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
+    public String getName() {
+        return name;
+    }
+    public void setName(String name) {
+        this.name = name;
+    }
 
-    public String getDescription() { return description; }
-    public void setDescription(String description) { this.description = description; }
+    public String getDescription() {
+        return description;
+    }
+    public void setDescription(String description) {
+        this.description = description;
+    }
 
-    public int getLevel() { return level; }
-    public void setLevel(int level) { this.level = level; }
+    public int getLevel() {
+        return level;
+    }
+    public void setLevel(int level) {
+        this.level = level;
+    }
 
-    public String getCastingTime() { return castingTime; }
-    public void setCastingTime(String castingTime) { this.castingTime = castingTime; }
+    public String getCastingTime() {
+        return castingTime;
+    }
+    public void setCastingTime(String castingTime) {
+        this.castingTime = castingTime;
+    }
 
-    public String getRange() { return range; }
-    public void setRange(String range) { this.range = range; }
+    public String getRange() {
+        return range;
+    }
+    public void setRange(String range) {
+        this.range = range;
+    }
 
-    public String getDuration() { return duration; }
-    public void setDuration(String duration) { this.duration = duration; }
+    public String getDuration() {
+        return duration;
+    }
+    public void setDuration(String duration) {
+        this.duration = duration;
+    }
 
-    public String getMagicSchool() { return magicSchool; }
-    public void setMagicSchool(String magicSchool) { this.magicSchool = magicSchool; }
+    public String getMagicSchool() {
+        return magicSchool;
+    }
+    public void setMagicSchool(String magicSchool) {
+        this.magicSchool = magicSchool;
+    }
 
-    public boolean isRequiresConcentration() { return requiresConcentration; }
-    public void setRequiresConcentration(boolean requiresConcentration) { this.requiresConcentration = requiresConcentration; }
+    public boolean isRequiresConcentration() {
+        return requiresConcentration;
+    }
+    public void setRequiresConcentration(boolean requiresConcentration) {
+        this.requiresConcentration = requiresConcentration;
+    }
 
-    public String getDamageDice() { return damageDice; }
-    public void setDamageDice(String damageDice) { this.damageDice = damageDice; }
+    public String getDamageDice() {
+        return damageDice;
+    }
+    public void setDamageDice(String damageDice) {
+        this.damageDice = damageDice;
+    }
 
-    public String getSavingThrowType() { return savingThrowType; }
-    public void setSavingThrowType(String savingThrowType) { this.savingThrowType = savingThrowType; }
+    public String getSavingThrowType() {
+        return savingThrowType;
+    }
+    public void setSavingThrowType(String savingThrowType) {
+        this.savingThrowType = savingThrowType;
+    }
 
-    public String getConditionApplied() { return conditionApplied; }
-    public void setConditionApplied(String conditionApplied) { this.conditionApplied = conditionApplied; }
+    public String getConditionApplied() {
+        return conditionApplied;
+    }
+    public void setConditionApplied(String conditionApplied) {
+        this.conditionApplied = conditionApplied;
+    }
 
-    public String getAvailableClassesJson() { return availableClassesJson; }
-    public void setAvailableClassesJson(String availableClassesJson) { this.availableClassesJson = availableClassesJson; }
+    public String getAvailableClassesJson() {
+        return availableClassesJson;
+    }
+    public void setAvailableClassesJson(String availableClassesJson) {
+        this.availableClassesJson = availableClassesJson;
+    }
 }

@@ -53,4 +53,33 @@ public class DamageCalculatorService {
 
         return finalDamage;
     }
+
+    /**
+     * Calcula o dano final de uma magia contra um alvo (Sobrecarga para Spells).
+     */
+    public int calculateDamage(com.tavernbrawl.model.Spell spell, Character caster, Character target, boolean isCritical) {
+        // Aproveita o método que já criamos para rolar os dados da magia
+        int baseDamage = calculateBaseSpellDamage(spell);
+
+        // Retorna o dano (No futuro, podemos adicionar lógica de vulnerabilidade elemental aqui)
+        return baseDamage;
+    }
+    /**
+     * Calcula o dano base de uma magia lendo a string de dados (Ex: "8d6").
+     */
+    public int calculateBaseSpellDamage(com.tavernbrawl.model.Spell spell) {
+        String[] diceParts = spell.getDamageDice().toLowerCase().split("d");
+        if (diceParts.length != 2) return 0;
+
+        int numberOfDice = Integer.parseInt(diceParts[0]);
+        int diceFaces = Integer.parseInt(diceParts[1]);
+        int totalDamage = 0;
+
+        for (int i = 0; i < numberOfDice; i++) {
+            totalDamage += (int) (Math.random() * diceFaces) + 1;
+        }
+
+        return totalDamage;
+    }
+
 }

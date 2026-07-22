@@ -26,18 +26,38 @@ public class Player extends Character {
     }
 
     // --- Getters e Setters Específicos ---
-    public String getCharacterClass() { return characterClass; }
-    public void setCharacterClass(String characterClass) { this.characterClass = characterClass; }
+    public String getCharacterClass() {
+        return characterClass;
+    }
+    public void setCharacterClass(String characterClass) {
+        this.characterClass = characterClass;
+    }
 
-    public String getSubclass() { return subclass; }
-    public void setSubclass(String subclass) { this.subclass = subclass; }
+    public String getSubclass() {
+        return subclass;
+    }
+    public void setSubclass(String subclass) {
+        this.subclass = subclass;
+    }
 
-    public String getRace() { return race; }
-    public void setRace(String race) { this.race = race; }
+    public String getRace() {
+        return race;
+    }
+    public void setRace(String race) {
+        this.race = race;
+    }
 
-    public int getDeathSaveSuccesses() { return deathSaveSuccesses; }
-    public void setDeathSaveSuccesses(int successes) { this.deathSaveSuccesses = successes; }
+    public int getDeathSaveSuccesses() {
+        return deathSaveSuccesses;
+    }
+    public void setDeathSaveSuccesses(int successes) {
+        this.deathSaveSuccesses = successes;
+    }
 
-    public int getDeathSavesFailures() { return deathSavesFailures; }
-    public void setDeathSavesFailures(int failures) { this.deathSavesFailures = failures; }
+    public int getDeathSavesFailures() {
+        return deathSavesFailures;
+    }
+    public void setDeathSavesFailures(int failures) {
+        this.deathSavesFailures = failures;
+    }
 }

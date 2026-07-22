@@ -14,12 +14,24 @@ public class NPC extends Character {
     }
 
     // --- Getters e Setters Específicos ---
-    public double getChallengeRating() { return challengeRating; }
-    public void setChallengeRating(double challengeRating) { this.challengeRating = challengeRating; }
+    public double getChallengeRating() {
+        return challengeRating;
+    }
+    public void setChallengeRating(double challengeRating) {
+        this.challengeRating = challengeRating;
+    }
 
-    public String getNpcType() { return npcType; }
-    public void setNpcType(String npcType) { this.npcType = npcType; }
+    public String getNpcType() {
+        return npcType;
+    }
+    public void setNpcType(String npcType) {
+        this.npcType = npcType;
+    }
 
-    public String getBehaviorTag() { return behaviorTag; }
-    public void setBehaviorTag(String behaviorTag) { this.behaviorTag = behaviorTag; }
+    public String getBehaviorTag() {
+        return behaviorTag;
+    }
+    public void setBehaviorTag(String behaviorTag) {
+        this.behaviorTag = behaviorTag;
+    }
 }

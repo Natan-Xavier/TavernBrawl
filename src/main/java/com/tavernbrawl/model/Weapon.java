@@ -60,36 +60,80 @@ public class Weapon implements Cloneable {
     }
 
     // --- Getters e Setters ---
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    public int getId() {
+        return id;
+    }
+    public void setId(int id) {
+        this.id = id;
+    }
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
+    public String getName() {
+        return name;
+    }
+    public void setName(String name) {
+        this.name = name;
+    }
 
-    public String getDescription() { return description; }
-    public void setDescription(String description) { this.description = description; }
+    public String getDescription() {
+        return description;
+    }
+    public void setDescription(String description) {
+        this.description = description;
+    }
 
-    public String getDamageDice() { return damageDice; }
-    public void setDamageDice(String damageDice) { this.damageDice = damageDice; }
+    public String getDamageDice() {
+        return damageDice;
+    }
+    public void setDamageDice(String damageDice) {
+        this.damageDice = damageDice;
+    }
 
-    public String getDamageType() { return damageType; }
-    public void setDamageType(String damageType) { this.damageType = damageType; }
+    public String getDamageType() {
+        return damageType;
+    }
+    public void setDamageType(String damageType) {
+        this.damageType = damageType;
+    }
 
-    public String getRarity() { return rarity; }
-    public void setRarity(String rarity) { this.rarity = rarity; }
+    public String getRarity() {
+        return rarity;
+    }
+    public void setRarity(String rarity) {
+        this.rarity = rarity;
+    }
 
-    public String getRange() { return range; }
-    public void setRange(String range) { this.range = range; }
+    public String getRange() {
+        return range;
+    }
+    public void setRange(String range) {
+        this.range = range;
+    }
 
-    public int getMagicBonus() { return magicBonus; }
-    public void setMagicBonus(int magicBonus) { this.magicBonus = magicBonus; }
+    public int getMagicBonus() {
+        return magicBonus;
+    }
+    public void setMagicBonus(int magicBonus) {
+        this.magicBonus = magicBonus;
+    }
 
-    public boolean isAttunementRequired() { return isAttunementRequired; }
-    public void setAttunementRequired(boolean attunementRequired) { this.isAttunementRequired = attunementRequired; }
+    public boolean isAttunementRequired() {
+        return isAttunementRequired;
+    }
+    public void setAttunementRequired(boolean attunementRequired) {
+        this.isAttunementRequired = attunementRequired;
+    }
 
-    public String getPropertiesJson() { return propertiesJson; }
-    public void setPropertiesJson(String propertiesJson) { this.propertiesJson = propertiesJson; }
+    public String getPropertiesJson() {
+        return propertiesJson;
+    }
+    public void setPropertiesJson(String propertiesJson) {
+        this.propertiesJson = propertiesJson;
+    }
 
-    public List<Spell> getBoundAbilities() { return boundAbilities; }
-    public void setBoundAbilities(List<Spell> boundAbilities) { this.boundAbilities = boundAbilities; }
+    public List<Spell> getBoundAbilities() {
+        return boundAbilities;
+    }
+    public void setBoundAbilities(List<Spell> boundAbilities) {
+        this.boundAbilities = boundAbilities;
+    }
 }
